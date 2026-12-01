@@ -1,4 +1,6 @@
 using LeaveFlow.Api.Models;
+using Microsoft.EntityFrameworkCore.SqlServer;
+using Microsoft.EntityFrameworkCore.Design;
 using Microsoft.EntityFrameworkCore;
 
 namespace LeaveFlow.Api.Data;
